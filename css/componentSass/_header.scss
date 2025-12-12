@@ -1,0 +1,96 @@
+@use "var" as *;
+@use "mixin" as *;
+
+header {
+  padding: 2rem 1rem;
+  text-align: center;
+  animation: fadeInDown 0.8s ease-out;
+
+  h1 {
+    font-weight: 300;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    letter-spacing: 2px;
+  }
+
+  .search-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+
+    #citySearch {
+      flex: 1;
+      padding: 12px 20px;
+      border: 1px solid $glass-border-strong;
+      border-radius: 25px;
+      font-size: 1rem;
+      outline: none;
+      background-color: $glass-bg;
+      color: $text-color;
+      font-family: $font-main;
+      backdrop-filter: blur(5px);
+      transition: all 0.3s ease;
+
+      &::placeholder {
+        color: rgba(255, 255, 255, 0.6);
+      }
+
+      &:focus {
+        background-color: $glass-hover;
+        border-color: $text-color;
+        box-shadow: 0 0 15px $glass-bg;
+      }
+    }
+
+    #searchBtn,
+    #geolocBtn {
+      @include flex-center;
+      width: 50px;
+      height: 50px;
+      border: 1px solid $glass-border-strong;
+      border-radius: 50%;
+      background-color: $glass-bg;
+      color: $text-color;
+      cursor: pointer;
+      font-size: 1.2rem;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background-color: rgba(255, 255, 255, 0.3);
+        transform: scale(1.05);
+      }
+    }
+
+    .suggestions {
+      position: absolute;
+      top: 110%;
+      left: 0;
+      width: 100%;
+      background-color: rgba(22, 48, 96, 0.95);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 15px;
+      z-index: 1000;
+      display: none;
+      overflow: hidden;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+      .suggestion-item {
+        padding: 15px 20px;
+        cursor: pointer;
+        color: $text-color;
+        transition: background 0.2s ease;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        text-align: left;
+
+        &:hover {
+          background-color: $glass-hover;
+        }
+      }
+    }
+  }
+}

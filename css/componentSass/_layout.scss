@@ -1,0 +1,21 @@
+@use "var" as *;
+@use "mixin" as *;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(180deg, $primary-color 0%, $secondary-color 100%);
+  font-family: $font-main;
+  color: $text-color;
+  min-height: 100vh;
+  padding-bottom: 2rem;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

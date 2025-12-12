@@ -1,0 +1,13 @@
+@use "var" as *;
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin glass-effect {
+  background-color: $glass-bg;
+  border: 1px solid $glass-border;
+  backdrop-filter: blur(10px);
+}

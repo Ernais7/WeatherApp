@@ -1,0 +1,14 @@
+@use "componentSass/var" as *;
+@use "componentSass/mixin" as *;
+
+@use "componentSass/layout";
+@use "componentSass/header";
+@use "componentSass/animation";
+@use "componentSass/main";
+@use "componentSass/responsive";
+
+/* 2. Then load CSS Imports (Fonts) */
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100;1,300;1,800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Oswald&display=swap");
+
+/* 3. Your other styles (if any) go here */
